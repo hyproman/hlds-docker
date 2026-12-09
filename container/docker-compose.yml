@@ -7,6 +7,7 @@ services:
         - FLAG=${FLAG}
         - VERSION=${VERSION}
         - IMAGE=${IMAGE}
+        - REHLDS_INSTALL=${REHLDS_INSTALL}
     restart: unless-stopped
     volumes:
       - "./config:/temp/config"
@@ -20,6 +21,7 @@ services:
       - FLAG=${FLAG}
       - VERSION=${VERSION}
       - IMAGE=${IMAGE}
+      - REHLDS_INSTALL=${REHLDS_INSTALL}
       # 📣 Uncomment to have the container re-check Steam for game file updates on every start.
       # - AUTO_UPDATE=true
     command: +maxplayers 12 +log on +rcon_password "changeme" +map crossfire
